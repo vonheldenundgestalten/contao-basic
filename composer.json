@@ -1,6 +1,6 @@
 {
     "name": "vonheldenundgestalten/contao-basic",
-    "description": "Basic stylings for all VHUG projects (for Contao 5.3.x)",
+    "description": "Basic stylings for all VHUG projects (for Contao 6.x)",
     "type": "contao-bundle",
     "license": "MIT",
     "authors": [
@@ -16,7 +16,7 @@
         }
     ],
     "require": {
-        "contao/core-bundle": "^5.3 || ^6.1"
+        "contao/core-bundle": "^6.0"
     },
     "replace": {
         "magmell-agentur/contao-basic": "@dev"
